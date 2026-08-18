@@ -6,4 +6,11 @@ formal publication - https://johnmoehrke.github.io/ConsentWithSegmentation
 
 ci-build - http://build.fhir.org/ig/JohnMoehrke/ConsentWithSegmentation/branches/main/index.html
 
-poke build ....
+
+## Related Consent Implementation Guides
+
+- [Consent about AI use](https://github.com/JohnMoehrke/ConsentAboutAI)
+- [Emancipation using Consent](https://github.com/JohnMoehrke/emancipation)
+- [Related Person Consent](https://github.com/JohnMoehrke/RelatedPersonConsent)
+- [Consent with XACML encoded rules](https://github.com/JohnMoehrke/xacml-consent)
+
